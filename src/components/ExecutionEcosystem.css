@@ -1,0 +1,114 @@
+.ecosystem-section {
+    width: 100%;
+    padding: 128px 24px;
+    background: #F8FAFC;
+}
+
+.ecosystem-container {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.ecosystem-header {
+    margin-bottom: 80px;
+}
+
+.ecosystem-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.04em;
+    color: #2C3E50;
+}
+
+.ecosystem-accent {
+    width: 160px;
+    height: 4px;
+    background: #E67E22;
+    margin-top: 24px;
+}
+
+.ecosystem-stages {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.ecosystem-stage {
+    flex: 1 1 0;
+    min-width: 180px;
+    background: white;
+    padding: 32px;
+    border: 1px solid rgba(44, 62, 80, 0.05);
+    transition: border-color 0.2s ease;
+}
+
+.ecosystem-stage:hover {
+    border-color: rgba(230, 126, 34, 0.5);
+}
+
+.stage-number {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    font-family: 'JetBrains Mono', monospace;
+    color: #E67E22;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: 16px;
+}
+
+.stage-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.04em;
+    color: #2C3E50;
+    margin-bottom: 16px;
+}
+
+.stage-desc {
+    font-size: 12px;
+    line-height: 1.7;
+    color: rgba(44, 62, 80, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .ecosystem-stages {
+        gap: 4px;
+    }
+
+    .ecosystem-stage {
+        flex: 1 1 calc(50% - 4px);
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .ecosystem-section {
+        padding: 80px 16px;
+    }
+
+    .ecosystem-stage {
+        min-width: 220px;
+        padding: 24px;
+    }
+
+    .ecosystem-header {
+        margin-bottom: 48px;
+    }
+}
+
+@media (max-width: 480px) {
+    .ecosystem-section {
+        padding: 64px 16px;
+    }
+
+    .ecosystem-stage {
+        min-width: 200px;
+    }
+}

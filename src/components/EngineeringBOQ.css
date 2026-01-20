@@ -1,0 +1,237 @@
+.boq-section {
+    width: 100%;
+    padding: 128px 24px;
+    background: #2C3E50;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.boq-container {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 96px;
+    align-items: center;
+}
+
+/* Content Side */
+.boq-content {
+    width: 100%;
+}
+
+.boq-label {
+    display: block;
+    font-size: 10px;
+    font-weight: 900;
+    color: #E67E22;
+    text-transform: uppercase;
+    letter-spacing: 0.6em;
+    margin-bottom: 32px;
+}
+
+.boq-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(32px, 5vw, 60px);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.04em;
+    line-height: 0.9;
+    margin-bottom: 40px;
+}
+
+.text-orange {
+    color: #E67E22;
+}
+
+.boq-description {
+    font-size: clamp(16px, 1.5vw, 20px);
+    color: rgba(255, 255, 255, 0.4);
+    line-height: 1.7;
+    margin-bottom: 48px;
+}
+
+.boq-features {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.boq-feature {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: border-color 0.2s ease;
+}
+
+.boq-feature:hover {
+    border-color: rgba(230, 126, 34, 0.3);
+}
+
+.feature-icon {
+    width: 24px;
+    height: 24px;
+    color: #E67E22;
+    flex-shrink: 0;
+}
+
+.feature-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.04em;
+    margin-bottom: 4px;
+}
+
+.feature-desc {
+    font-size: 12px;
+    opacity: 0.4;
+}
+
+/* Visual Card Side */
+.boq-visual {
+    width: 100%;
+}
+
+.boq-card {
+    background: white;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    color: #2C3E50;
+}
+
+.boq-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 16px;
+    margin-bottom: 32px;
+    border-bottom: 1px solid rgba(44, 62, 80, 0.1);
+}
+
+.boq-card-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.spreadsheet-icon {
+    width: 20px;
+    height: 20px;
+    color: #E67E22;
+}
+
+.boq-card-header-left span {
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+}
+
+.audit-badge {
+    padding: 4px 8px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 8px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.boq-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.boq-table-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    opacity: 0.4;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(44, 62, 80, 0.05);
+}
+
+.boq-table-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.variance-negative {
+    color: #ef4444;
+}
+
+.variance-positive {
+    color: #22c55e;
+}
+
+.boq-chart-placeholder {
+    height: 128px;
+    background: #F8FAFC;
+    border: 1px solid rgba(44, 62, 80, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.chart-icon {
+    width: 48px;
+    height: 48px;
+    opacity: 0.1;
+}
+
+.boq-note {
+    font-size: 9px;
+    color: rgba(44, 62, 80, 0.4);
+    line-height: 1.6;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .boq-container {
+        grid-template-columns: 1fr;
+        gap: 64px;
+    }
+
+    .boq-section {
+        padding: 80px 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .boq-section {
+        padding: 64px 16px;
+    }
+
+    .boq-feature {
+        padding: 16px;
+    }
+
+    .boq-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .boq-title {
+        font-size: 28px;
+    }
+
+    .boq-label {
+        letter-spacing: 0.3em;
+    }
+}
